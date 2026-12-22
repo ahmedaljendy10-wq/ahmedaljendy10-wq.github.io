@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>غرفة الدرس | أحمد الجندي</title>
+<meta name="description" content="روابط الدروس">
+<meta name="theme-color" content="#0D4636">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#F2F6F3;--surface:#fff;--ink:#0F2420;--muted:#4B605A;--line:#D3DFD8;--green:#0D4636;--ok:#0D6B3A;--bad:#B3261E;--gold:#D7B45B}
+@media (prefers-color-scheme:dark){:root{--bg:#07151A;--surface:#0E2128;--ink:#E7EFEB;--muted:#9BB1AA;--line:#1D3A41;--green:#D7B45B;--ok:#6FD39A;--bad:#FF8F85}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Arabic","Noto Sans Arabic","Segoe UI",system-ui,sans-serif;font-size:18px;line-height:1.7}
+.wrap{max-width:720px;margin:0 auto;padding:24px 16px 64px}
+h1{font-family:"Amiri",serif;font-size:2rem;margin:8px 0 4px;color:var(--green);line-height:1.3}
+.sub{color:var(--muted);margin:0 0 20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.fld{display:grid;gap:6px;margin-bottom:14px}.fld span{font-weight:600}
+.fld input{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:6px 0 16px}.chk input{margin-top:7px;width:18px;height:18px}
+.h2{font-family:"Amiri",serif;font-size:1.8rem;margin:0 0 2px;color:#1E2A33;line-height:1.4}
+@media (prefers-color-scheme:dark){.h2{color:var(--ink)}}
+.req{color:#D32F2F;margin-inline-end:4px}
+.fld input{border-radius:14px;padding:14px 16px;border-color:#C6D0DC}
+.fld input::placeholder{color:#8795A6;opacity:1}
+.btn.go{width:100%;display:flex;align-items:center;justify-content:center;gap:12px;font-size:1.2rem;padding:16px 26px;border-radius:16px;box-shadow:0 8px 18px rgba(13,70,54,.25);background:#0F5132}
+@media (prefers-color-scheme:dark){.btn.go{background:var(--green)}}
+.btn{font:inherit;font-weight:600;cursor:pointer;border:0;border-radius:10px;padding:12px 26px;background:var(--green);color:#fff;min-height:48px}
+@media (prefers-color-scheme:dark){.btn{color:#0B2A22}}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.hp{position:absolute;inset-inline-start:-9999px;width:1px;height:1px;opacity:0}
+.prog{display:flex;justify-content:space-between;color:var(--muted);font-size:.95rem;margin-bottom:8px}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin-bottom:18px}.bar i{display:block;height:100%;background:var(--green);width:0;transition:width .3s}
+.sec{font-weight:600;color:var(--green);margin-bottom:6px}
+fieldset{border:0;margin:0;padding:0}
+legend{padding:0;font-size:1.25rem;font-weight:600;line-height:1.7;margin-bottom:4px}
+.en{color:var(--muted);font-size:1rem;direction:ltr;text-align:left;margin:0 0 14px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;border:2px solid var(--line);border-radius:10px;padding:10px 14px;cursor:pointer;min-height:52px;font-size:1.3rem}
+.opt input{width:20px;height:20px;flex:none}
+.opt.lat{direction:ltr}
+.opt:has(input:checked){border-color:var(--green)}
+.opt.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,transparent)}
+.opt.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,transparent)}
+.mark{margin-inline-start:auto;font-weight:700;font-size:1rem}
+.fb{margin:16px 0 0;font-weight:600;min-height:1.7em}.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}
+.row{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+.score{font-family:"Amiri",serif;font-size:3rem;color:var(--green);margin:4px 0;direction:ltr;text-align:start;unicode-bidi:isolate}
+table{width:100%;border-collapse:collapse;margin:14px 0}td{padding:8px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:end;font-weight:600;white-space:nowrap;direction:ltr;unicode-bidi:isolate}
+.note{color:var(--muted);font-size:.95rem}
+.st{font-weight:600;min-height:1.6em}.st.bad{color:var(--bad)}
+a{color:var(--green)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+[hidden]{display:none!important}
+.card{margin-bottom:16px}.h2{margin-bottom:8px}
+.fld select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid #C6D0DC;border-radius:14px;padding:14px 16px;width:100%}
+.btn{text-decoration:none;display:inline-flex;align-items:center;justify-content:center}.btn.alt{background:transparent;color:var(--green);border:1px solid var(--line)}
+.btn.sm{padding:8px 14px;min-height:44px}
+#out{margin-top:14px}.lk{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.lk b{flex:1 1 120px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>غرفة الدرس</h1>
+<p class="sub">روابط الاجتماعات والسبورة. هذه الصفحة لك أنت.</p>
+<section class="card">
+<h2 class="h2">١. افتح اجتماعًا</h2>
+<p class="note">يفتح Google Meet اجتماعًا جديدًا بحسابك. انسخ الرابط من هناك والصقه بالأسفل.</p>
+<div class="row"><a class="btn" href="https://meet.google.com/new" target="_blank" rel="noopener">اجتماع جديد</a><a class="btn alt" href="../board/" target="_blank">افتح السبورة</a></div>
+</section>
+<section class="card">
+<h2 class="h2">٢. جهّز رسالة الطالب</h2>
+<form id="f">
+<label class="fld"><span>رابط الاجتماع</span><input id="u" dir="ltr" inputmode="url" required placeholder="https://meet.google.com/abc-defg-hij"></label>
+<label class="fld"><span>اسم الطالب أو المجموعة</span><input id="n" required></label>
+<label class="fld"><span>الموعد بتوقيت القاهرة</span><input id="d" type="datetime-local" required></label>
+<label class="fld"><span>توقيت الطالب</span><select id="z"><option value="Europe/London">بريطانيا</option><option value="Europe/Paris">فرنسا</option><option value="Europe/Berlin">ألمانيا</option><option value="America/New_York">أمريكا وكندا (نيويورك وتورنتو)</option><option value="America/Chicago">أمريكا (شيكاغو)</option><option value="America/Los_Angeles">أمريكا وكندا (لوس أنجلوس وفانكوفر)</option><option value="Australia/Sydney">أستراليا (سيدني)</option><option value="Asia/Riyadh">السعودية</option><option value="Africa/Cairo">مصر</option></select></label>
+<label class="fld"><span>لغة الرسالة</span><select id="l"><option value="en">الإنجليزية</option><option value="ar">العربية</option></select></label>
+<button class="btn" type="submit">جهّز الرسالة</button><p class="st bad" id="er" role="status"></p>
+</form>
+<div id="out" hidden><textarea id="m" rows="7" dir="auto" aria-label="الرسالة"></textarea><div class="row"><button class="btn" id="cp" type="button">انسخ الرسالة</button><a class="btn alt" id="wa" target="_blank" rel="noopener">أرسل بواتساب</a></div></div>
+</section>
+<section class="card"><h2 class="h2">روابطي المحفوظة</h2><p class="note" id="em">لا توجد روابط بعد. كل رسالة تجهّزها يُحفظ رابطها هنا، على هذا الجهاز فقط.</p><div id="ls"></div></section>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i);},K="aj_class_links",mem=[];
+function load(){try{mem=JSON.parse(localStorage.getItem(K))||[];}catch(e){}return mem;}
+function save(a){mem=a;try{localStorage.setItem(K,JSON.stringify(a));}catch(e){}}
+function off(t,z){var p={};new Intl.DateTimeFormat("en-US",{timeZone:z,hourCycle:"h23",year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"numeric"}).formatToParts(new Date(t)).forEach(function(x){p[x.type]=+x.value;});return Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute)-t;}
+function cairo(v){var w=Date.parse(v+":00Z"),t=w-off(w,"Africa/Cairo");return w-off(t,"Africa/Cairo");}
+function draw(){
+  var a=load(),b=$("ls");b.innerHTML="";$("em").hidden=a.length>0;
+  a.forEach(function(x,i){
+    var r=document.createElement("div");r.className="lk";
+    var s=document.createElement("b");s.textContent=x.n;r.appendChild(s);
+    var mk=function(t,f){var c=document.createElement("button");c.type="button";c.className="btn alt sm";c.textContent=t;c.onclick=f;r.appendChild(c);};
+    mk("ادخل",function(){window.open(x.u,"_blank","noopener");});
+    mk("استخدمه",function(){$("u").value=x.u;$("n").value=x.n;$("z").value=x.z;$("l").value=x.l;$("d").focus();});
+    mk("احذف",function(){a.splice(i,1);save(a);draw();});
+    b.appendChild(r);
+  });
+}
+$("f").onsubmit=function(ev){
+  ev.preventDefault();
+  var u=$("u").value.trim(),m=u.match(/meet\.google\.com\/([a-z]{3}-[a-z]{4}-[a-z]{3})/i);
+  if(!m){$("er").textContent="الرابط غير صحيح. شكله: meet.google.com/abc-defg-hij";$("out").hidden=true;return;}
+  $("er").textContent="";u="https://meet.google.com/"+m[1].toLowerCase();
+  var n=$("n").value.trim(),z=$("z").value,l=$("l").value,t=cairo($("d").value),loc=l==="ar"?"ar-EG":"en-GB";
+  var day=new Intl.DateTimeFormat(loc,{timeZone:z,weekday:"long",day:"numeric",month:"long"}).format(t),tm=new Intl.DateTimeFormat(loc,{timeZone:z,hour:"numeric",minute:"2-digit",hour12:true}).format(t);
+  $("m").value=l==="ar"?"السلام عليكم "+n+"،\n\nموعد درسنا: "+day+"، الساعة "+tm+" بتوقيت بلدك.\nرابط الدرس:\n"+u+"\n\nأحمد الجندي":"Assalamu alaikum "+n+",\n\nOur lesson is on "+day+" at "+tm+" (your local time).\nJoin here:\n"+u+"\n\nUstadh Ahmed";
+  $("out").hidden=false;wa();
+  var a=load().filter(function(x){return x.n!==n;});a.unshift({n:n,u:u,z:z,l:l});save(a);draw();
+};
+function wa(){$("wa").href="https://wa.me/?text="+encodeURIComponent($("m").value);}
+$("m").oninput=wa;
+$("cp").onclick=function(){var b=this,ok=function(){b.textContent="تم النسخ";setTimeout(function(){b.textContent="انسخ الرسالة";},1800);};$("m").select();if(navigator.clipboard)navigator.clipboard.writeText($("m").value).then(ok,function(){});else{document.execCommand("copy");ok();}};
+draw();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>اختبار تحديد مستوى العربية | Arabic placement test | أحمد الجندي</title>
+<meta name="description" content="اختبار قصير لتحديد مستواك في اللغة العربية. A short Arabic placement test, from reading to advanced grammar.">
+<meta name="theme-color" content="#0D4636">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#F2F6F3;--surface:#fff;--ink:#0F2420;--muted:#4B605A;--line:#D3DFD8;--green:#0D4636;--ok:#0D6B3A;--bad:#B3261E;--gold:#D7B45B}
+@media (prefers-color-scheme:dark){:root{--bg:#07151A;--surface:#0E2128;--ink:#E7EFEB;--muted:#9BB1AA;--line:#1D3A41;--green:#D7B45B;--ok:#6FD39A;--bad:#FF8F85}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Arabic","Noto Sans Arabic","Segoe UI",system-ui,sans-serif;font-size:18px;line-height:1.7}
+.wrap{max-width:720px;margin:0 auto;padding:24px 16px 64px}
+h1{font-family:"Amiri",serif;font-size:2rem;margin:8px 0 4px;color:var(--green);line-height:1.3}
+.sub{color:var(--muted);margin:0 0 20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.fld{display:grid;gap:6px;margin-bottom:14px}.fld span{font-weight:600}
+.fld input{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:6px 0 16px}.chk input{margin-top:7px;width:18px;height:18px}
+.h2{font-family:"Amiri",serif;font-size:1.8rem;margin:0 0 2px;color:#1E2A33;line-height:1.4}
+@media (prefers-color-scheme:dark){.h2{color:var(--ink)}}
+.req{color:#D32F2F;margin-inline-end:4px}
+.fld input{border-radius:14px;padding:14px 16px;border-color:#C6D0DC}
+.fld input::placeholder{color:#8795A6;opacity:1}
+.btn.go{width:100%;display:flex;align-items:center;justify-content:center;gap:12px;font-size:1.2rem;padding:16px 26px;border-radius:16px;box-shadow:0 8px 18px rgba(13,70,54,.25);background:#0F5132}
+@media (prefers-color-scheme:dark){.btn.go{background:var(--green)}}
+.btn{font:inherit;font-weight:600;cursor:pointer;border:0;border-radius:10px;padding:12px 26px;background:var(--green);color:#fff;min-height:48px}
+@media (prefers-color-scheme:dark){.btn{color:#0B2A22}}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.hp{position:absolute;inset-inline-start:-9999px;width:1px;height:1px;opacity:0}
+.prog{display:flex;justify-content:space-between;color:var(--muted);font-size:.95rem;margin-bottom:8px}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin-bottom:18px}.bar i{display:block;height:100%;background:var(--green);width:0;transition:width .3s}
+.sec{font-weight:600;color:var(--green);margin-bottom:6px}
+fieldset{border:0;margin:0;padding:0}
+legend{padding:0;font-size:1.25rem;font-weight:600;line-height:1.7;margin-bottom:4px}
+.en{color:var(--muted);font-size:1rem;direction:ltr;text-align:left;margin:0 0 14px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;border:2px solid var(--line);border-radius:10px;padding:10px 14px;cursor:pointer;min-height:52px;font-size:1.3rem}
+.opt input{width:20px;height:20px;flex:none}
+.opt.lat{direction:ltr}
+.opt:has(input:checked){border-color:var(--green)}
+.opt.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,transparent)}
+.opt.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,transparent)}
+.mark{margin-inline-start:auto;font-weight:700;font-size:1rem}
+.fb{margin:16px 0 0;font-weight:600;min-height:1.7em}.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}
+.row{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+.score{font-family:"Amiri",serif;font-size:3rem;color:var(--green);margin:4px 0;direction:ltr;text-align:start;unicode-bidi:isolate}
+table{width:100%;border-collapse:collapse;margin:14px 0}td{padding:8px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:end;font-weight:600;white-space:nowrap;direction:ltr;unicode-bidi:isolate}
+.note{color:var(--muted);font-size:.95rem}
+.st{font-weight:600;min-height:1.6em}.st.bad{color:var(--bad)}
+a{color:var(--green)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+[hidden]{display:none!important}
+.btn{text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn.alt{background:transparent;color:var(--green);border:1px solid var(--line)}
+.opt.dk{font-size:1rem;color:var(--muted)}
+#qt:focus,#rl:focus{outline:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="note" style="margin:0"><a id="home" href="../">أحمد الجندي</a></p>
+<h1>اختبار تحديد المستوى</h1>
+<p class="sub" dir="ltr" style="text-align:right">Arabic placement test</p>
+<section id="s1" class="card">
+<p style="margin-top:0">يبدأ الاختبار سهلًا ثم يتدرّج، ويتوقف عند مستواك. من ٥ إلى ٢٠ سؤالًا، ولا يطلب بياناتك.</p>
+<p class="en">It starts easy, gets harder, and stops at your level. 5 to 20 questions, and no personal details needed. If you don't know an answer, choose "I don't know" rather than guessing.</p>
+<button class="btn go" id="go" type="button">ابدأ الاختبار <bdi dir="ltr">· Start</bdi></button>
+</section>
+<section id="s2" class="card" hidden>
+<div class="prog"><span id="sec"></span><span id="pn"></span></div>
+<div class="bar" aria-hidden="true"><i id="pb"></i></div>
+<fieldset><legend id="qt" tabindex="-1"></legend><p class="en" id="qe"></p><div class="opts" id="opts"></div></fieldset>
+<div class="row"><button class="btn" id="nx" type="button" disabled>التالي <bdi dir="ltr">· Next</bdi></button></div>
+</section>
+<section id="s3" class="card" hidden>
+<p style="margin:0">مستواك التقريبي <bdi dir="ltr" class="note">· Your approximate level</bdi></p>
+<div class="score" id="rl" style="direction:rtl;font-size:2.4rem;line-height:1.4" tabindex="-1"></div>
+<p id="ra" style="margin:0 0 6px"></p><p id="re" class="en"></p>
+<table id="tb"></table>
+<div class="row"><a class="btn" id="b1"></a><a class="btn alt" id="b2"></a></div>
+<p class="note" style="margin:18px 0 0">هذه نتيجة مبدئية، ويؤكد الأستاذ مستواك معك قبل البدء.<br><span dir="ltr" style="unicode-bidi:isolate">This is a first estimate. Your teacher confirms your level with you before you start.</span></p>
+<div class="row"><button class="btn alt" id="again" type="button">إعادة الاختبار <bdi dir="ltr">· Retake</bdi></button></div>
+</section>
+</div>
+<script>
+var Q=[{"b": 0, "ar": "أَيُّ كَلِمَةٍ تَبْدَأُ بِحَرْفِ (خ)؟", "en": "Which word begins with the letter خ?", "o": ["خُبْزٌ", "حِبْرٌ", "جَبَلٌ", "حَجَرٌ"]}, {"b": 0, "ar": "مَا الكَلِمَةُ الَّتِي تَتَكَوَّنُ مِنَ الحُرُوفِ: (ق + ل + م)؟", "en": "Which word do the letters ق + ل + م make?", "o": ["قَلَمٌ", "قَمَرٌ", "عَلَمٌ", "مَلِكٌ"]}, {"b": 0, "ar": "كَيْفَ تُنْطَقُ كَلِمَةُ (كِتَابٌ)؟", "en": "How is كِتَابٌ pronounced?", "o": ["Ki-taa-bun", "Ka-taa-bun", "Ku-tu-bun", "Kaa-ti-bun"], "lat": 1}, {"b": 0, "ar": "أَيُّ كَلِمَةٍ فِيهَا شَدَّةٌ؟", "en": "Which word contains a shaddah?", "o": ["سَيَّارَةٌ", "مَدِينَةٌ", "نَافِذَةٌ", "حَدِيقَةٌ"]}, {"b": 0, "ar": "فِي أَيِّ كَلِمَةٍ لَا تُنْطَقُ لَامُ (الـ)؟", "en": "In which word is the lam of الـ not pronounced?", "o": ["السَّمَاءُ", "القَلَمُ", "البَيْتُ", "الجَبَلُ"]}, {"b": 1, "ar": "مَا مَعْنَى: «أَيْنَ تَسْكُنُ؟»", "en": "What does this question mean?", "o": ["Where do you live?", "What do you study?", "How old are you?", "When do you travel?"], "lat": 1}, {"b": 1, "ar": "هَذِهِ ......... جَدِيدَةٌ.", "en": "Choose the word that completes the sentence.", "o": ["سَيَّارَةٌ", "بَيْتٌ", "كِتَابٌ", "قَلَمٌ"]}, {"b": 1, "ar": "نَحْنُ ......... اللُّغَةَ العَرَبِيَّةَ كُلَّ يَوْمٍ.", "en": "Choose the correct verb.", "o": ["نَدْرُسُ", "يَدْرُسُ", "أَدْرُسُ", "تَدْرُسِينَ"]}, {"b": 1, "ar": "مَا جَمْعُ كَلِمَةِ (كِتَابٌ)؟", "en": "What is the plural of كِتَابٌ?", "o": ["كُتُبٌ", "كُتَّابٌ", "مَكَاتِبُ", "كَاتِبَاتٌ"]}, {"b": 1, "ar": "......... تُسَافِرُ إِلَى مِصْرَ؟ – فِي الصَّيْفِ.", "en": "Choose the correct question word.", "o": ["مَتَى", "أَيْنَ", "مَنْ", "مَاذَا"]}, {"b": 2, "ar": "أَيْنَ الفَاعِلُ فِي جُمْلَةِ: «كَتَبَ الدَّرْسَ الطَّالِبُ»؟", "en": "Which word is the subject (faʿil)?", "o": ["الطَّالِبُ", "الدَّرْسَ", "كَتَبَ", "ضَمِيرٌ مُسْتَتِرٌ"]}, {"b": 2, "ar": "إِنَّ ......... مُجْتَهِدُونَ.", "en": "Choose the correct form.", "o": ["الطُّلَّابَ", "الطُّلَّابُ", "الطُّلَّابِ", "طُلَّابٌ"]}, {"b": 2, "ar": "كَانَ الجَوُّ ......... أَمْسِ.", "en": "Choose the correct form.", "o": ["جَمِيلًا", "جَمِيلٌ", "جَمِيلٍ", "جَمِيلُ"]}, {"b": 2, "ar": "لَمْ ......... الطَّالِبُ الوَاجِبَ.", "en": "Choose the correct form.", "o": ["يَكْتُبْ", "يَكْتُبُ", "يَكْتُبَ", "كَتَبَ"]}, {"b": 2, "ar": "قَرَأْتُ ثَلَاثَةَ ......... .", "en": "Choose the correct form.", "o": ["كُتُبٍ", "كُتُبًا", "كِتَابًا", "كُتُبٌ"]}, {"b": 3, "ar": "مَا وَزْنُ الفِعْلِ (اِسْتَخْرَجَ)؟", "en": "What is the pattern (wazn) of this verb?", "o": ["اِسْتَفْعَلَ", "اِفْتَعَلَ", "اِنْفَعَلَ", "تَفَعَّلَ"]}, {"b": 3, "ar": "مَا إِعْرَابُ (ضَاحِكًا) فِي: «جَاءَ الطَّالِبُ ضَاحِكًا»؟", "en": "What is the grammatical role of ضَاحِكًا?", "o": ["حَالٌ", "تَمْيِيزٌ", "مَفْعُولٌ بِهِ", "نَعْتٌ"]}, {"b": 3, "ar": "مَا اسْمُ المَفْعُولِ مِنَ الفِعْلِ (قَالَ)؟", "en": "What is the passive participle of قَالَ?", "o": ["مَقُولٌ", "قَائِلٌ", "مَقَالٌ", "قَوْلٌ"]}, {"b": 3, "ar": "مَا نَوْعُ الأُسْلُوبِ فِي: «العِلْمُ نُورٌ»؟", "en": "Which rhetorical device is used?", "o": ["تَشْبِيهٌ بَلِيغٌ", "اِسْتِعَارَةٌ تَصْرِيحِيَّةٌ", "كِنَايَةٌ", "مَجَازٌ مُرْسَلٌ"]}, {"b": 3, "ar": "مَاذَا أَفَادَ تَقْدِيمُ المَفْعُولِ بِهِ فِي: ﴿إِيَّاكَ نَعْبُدُ﴾؟", "en": "What does placing the object first convey here?", "o": ["الاِخْتِصَاصَ", "التَّعَجُّبَ", "النَّفْيَ", "الاِسْتِفْهَامَ"]}];
+var BN=[["القراءة","Reading"],["المبتدئ","Beginner"],["المتوسط","Intermediate"],["المتقدم","Advanced"]], PER=5, PASS=4;
+var en=new URLSearchParams(location.search).get("l")==="en", home=en?"../en/":"../";
+var R=[
+ {k:"letters",n:"التمهيدي",e:"Preparatory",a:"ابدأ بتثبيت الحروف والحركات والقراءة، ثم تنتقل إلى المستوى الأول.",x:"Start by building up letters, vowels and reading, then move on to Level 1.",f:"p"},
+ {k:"beginner",n:"المبتدئ",e:"Beginner",a:"تقرأ العربية، ويناسبك أن تبدأ بالمستوى الأول.",x:"You can read Arabic, and Level 1 is a good place to start.",f:"b"},
+ {k:"intermediate",n:"المتوسط",e:"Intermediate",a:"لديك أساس جيد، ويناسبك تثبيت القواعد وتوسيع المفردات والتعبير.",x:"You have a good base. Next come firmer grammar, wider vocabulary and better expression.",f:"a"},
+ {k:"advanced",n:"المتقدم",e:"Advanced",a:"القواعد الأساسية ثابتة عندك، ويناسبك التعمّق في النحو والصرف والبلاغة.",x:"Your core grammar is solid. You are ready for deeper grammar, morphology and rhetoric.",f:"a"},
+ {k:"specialised",n:"الدراسات المتخصصة",e:"Specialised studies",a:"مستواك متقدم، ويناسبك أن تتخصص في النحو أو الصرف أو البلاغة أو التفسير.",x:"You are at an advanced level and ready to specialise in grammar, morphology, rhetoric or tafsir.",f:"a"}];
+var $=function(i){return document.getElementById(i);}, cur, sc, pick;
+function ar(n){return String(n).replace(/\d/g,function(d){return "٠١٢٣٤٥٦٧٨٩"[d];});}
+function show(i){["s1","s2","s3"].forEach(function(s){$(s).hidden=s!==i;});scrollTo(0,0);}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function start(){cur=0;sc=[0,0,0,0];show("s2");draw();}
+function draw(){
+  var q=Q[cur],n=cur%PER+1;pick=null;$("nx").disabled=true;
+  $("sec").textContent=BN[q.b][0]+" · "+BN[q.b][1];$("pn").textContent=ar(n)+" / "+ar(PER);$("pb").style.width=(n/PER*100)+"%";
+  $("qt").textContent=q.ar;$("qe").textContent=q.en;
+  var box=$("opts");box.innerHTML="";
+  var add=function(txt,ok,cls,dir){
+    var l=document.createElement("label"),r=document.createElement("input"),s=document.createElement("span");
+    l.className="opt"+cls;r.type="radio";r.name="o";s.textContent=txt;s.dir=dir;l.appendChild(r);l.appendChild(s);
+    r.addEventListener("change",function(){pick=ok;$("nx").disabled=false;});box.appendChild(l);
+  };
+  shuffle(q.o.map(function(t,i){return [t,i===0];})).forEach(function(o){add(o[0],o[1],q.lat?" lat":"",q.lat?"ltr":"rtl");});
+  add("لا أعرف · I don't know",false," dk","auto");
+  if(cur) $("qt").focus({preventScroll:true});
+}
+function next(){
+  var b=Q[cur].b;if(pick) sc[b]++;cur++;
+  if(cur%PER===0&&(sc[b]<PASS||cur===Q.length)) return done(sc[b]<PASS?b:b+1);
+  draw();
+}
+function done(i){
+  var r=R[i],seen=cur/PER,tot=0,t="";
+  for(var j=0;j<seen;j++){tot+=sc[j];t+="<tr><td>"+BN[j][0]+' <bdi dir="ltr" class="note">'+BN[j][1]+"</bdi></td><td>"+sc[j]+" / "+PER+"</td></tr>";}
+  $("rl").innerHTML=r.n+' <bdi dir="ltr" style="font-size:.6em">'+r.e+"</bdi>";$("ra").textContent=r.a;$("re").textContent=r.x;$("tb").innerHTML=t;
+  var base=home+"?level="+r.k+"&score="+tot+"-"+cur;
+  var L={p:["#book-private","احجز حصة فردية","Book private lessons"],b:["#beginners","سجّل في دورة المبتدئين","Join the beginners course"],a:["#book-advanced","احجز دراستك","Book your studies"]};
+  var set=function(id,o){$(id).href=base+o[0];$(id).textContent=en?o[2]:o[1];};
+  set("b1",L[r.f]);$("b2").hidden=r.f==="p";if(r.f!=="p") set("b2",L.p);
+  show("s3");$("rl").focus({preventScroll:true});
+}
+$("home").href=home;if(en)$("home").textContent="Ahmed Aljendy";
+$("go").onclick=start;$("again").onclick=start;$("nx").onclick=next;
+</script>
+<script data-goatcounter="https://ahmadaljendy.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
