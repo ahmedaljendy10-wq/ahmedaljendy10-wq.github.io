@@ -92,7 +92,7 @@ var BN=[["القراءة","Reading"],["المبتدئ","Beginner"],["المتو�
 var en=new URLSearchParams(location.search).get("l")==="en", home=en?"../en/":"../";
 var R=[
  {k:"letters",n:"التمهيدي",e:"Preparatory",a:"ابدأ بتثبيت الحروف والحركات والقراءة، ثم تنتقل إلى المستوى الأول.",x:"Start by building up letters, vowels and reading, then move on to Level 1.",f:"p"},
- {k:"beginner",n:"المبتدئ",e:"Beginner",a:"تقرأ العربية، ويناسبك أن تبدأ بالمستوى الأول.",x:"You can read Arabic, and Level 1 is a good place to start.",f:"b"},
+ {k:"beginner",n:"المبتدئ",e:"Beginner",a:"تقرأ العربية، ويناسبك أن تبدأ بالمستوى الأول.",x:"You can read Arabic, and Level 1 is a good place to start.",f:"p"},
  {k:"intermediate",n:"المتوسط",e:"Intermediate",a:"لديك أساس جيد، ويناسبك تثبيت القواعد وتوسيع المفردات والتعبير.",x:"You have a good base. Next come firmer grammar, wider vocabulary and better expression.",f:"a"},
  {k:"advanced",n:"المتقدم",e:"Advanced",a:"القواعد الأساسية ثابتة عندك، ويناسبك التعمّق في النحو والصرف والبلاغة.",x:"Your core grammar is solid. You are ready for deeper grammar, morphology and rhetoric.",f:"a"},
  {k:"specialised",n:"الدراسات المتخصصة",e:"Specialised studies",a:"مستواك متقدم، ويناسبك أن تتخصص في النحو أو الصرف أو البلاغة أو التفسير.",x:"You are at an advanced level and ready to specialise in grammar, morphology, rhetoric or tafsir.",f:"a"}];
@@ -125,7 +125,7 @@ function done(i){
   for(var j=0;j<seen;j++){tot+=sc[j];t+="<tr><td>"+BN[j][0]+' <bdi dir="ltr" class="note">'+BN[j][1]+"</bdi></td><td>"+sc[j]+" / "+PER+"</td></tr>";}
   $("rl").innerHTML=r.n+' <bdi dir="ltr" style="font-size:.6em">'+r.e+"</bdi>";$("ra").textContent=r.a;$("re").textContent=r.x;$("tb").innerHTML=t;
   var base=home+"?level="+r.k+"&score="+tot+"-"+cur;
-  var L={p:["#book-private","احجز حصة فردية","Book private lessons"],b:["#beginners","سجّل في دورة المبتدئين","Join the beginners course"],a:["#book-advanced","احجز دراستك","Book your studies"]};
+  var L={p:["#book-private","احجز حصة فردية","Book private lessons"],a:["#book-advanced","احجز دراستك","Book your studies"]};
   var set=function(id,o){$(id).href=base+o[0];$(id).textContent=en?o[2]:o[1];};
   set("b1",L[r.f]);$("b2").hidden=r.f==="p";if(r.f!=="p") set("b2",L.p);
   show("s3");$("rl").focus({preventScroll:true});
