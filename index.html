@@ -168,7 +168,7 @@ html[lang="ar"] .count b{font-family:"Amiri",serif}
 .sched .d small{color:var(--muted);font-size:.85rem}
 .note{margin-top:20px;color:var(--muted);font-size:.95rem}
 
-.clip-feat{margin:22px auto 0;max-width:760px}.clip-feat video{display:block;width:100%;aspect-ratio:16/9;border-radius:16px;background:#0F4037}.clip-feat figcaption{margin-top:10px;font-weight:700;font-size:1.1rem;text-align:center}.clip-feat small{display:block;font-weight:400;opacity:.8;font-size:.9rem}.clip-more{text-align:center;margin:18px 0 0}.clips[hidden]{display:none}.clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px;margin-top:22px}.clips figure{margin:0}.clips video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#0F4037}.clips figcaption{margin-top:9px;font-weight:600}.clips small{display:block;font-weight:400;opacity:.8}.clips-h{margin:0 0 4px;font-size:1.25rem}.clips+h3,.yt-h{margin:38px 0 0;font-size:1.25rem}
+.feat-snd{display:block;margin:12px auto 0;min-height:46px;padding:8px 22px;border:0;border-radius:999px;background:var(--gold-bright);color:#0B2A22;font:inherit;font-weight:700;font-size:1.05rem;cursor:pointer}.feat-snd[hidden]{display:none}.clip-more .btn{margin:4px}.clip-feat{margin:22px auto 0;max-width:760px}.clip-feat video{display:block;width:100%;aspect-ratio:16/9;border-radius:16px;background:#0F4037}.clip-feat figcaption{margin-top:10px;font-weight:700;font-size:1.1rem;text-align:center}.clip-feat small{display:block;font-weight:400;opacity:.8;font-size:.9rem}.clip-more{text-align:center;margin:18px 0 0}.clips[hidden]{display:none}.clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px;margin-top:22px}.clips figure{margin:0}.clips video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#0F4037}.clips figcaption{margin-top:9px;font-weight:600}.clips small{display:block;font-weight:400;opacity:.8}.clips-h{margin:0 0 4px;font-size:1.25rem}.clips+h3,.yt-h{margin:38px 0 0;font-size:1.25rem}
 .vid{position:relative;margin-top:26px;aspect-ratio:16/9;max-width:860px;border-radius:14px;overflow:hidden;background:linear-gradient(160deg,var(--green),var(--navy));border:1px solid var(--line)}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vid-play{position:absolute;inset:0;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:transparent;border:0;color:var(--on-green);font:inherit;font-weight:600;font-size:1.1rem;cursor:pointer}
@@ -284,7 +284,7 @@ footer{background:var(--green);color:var(--on-green-muted);padding-block:22px;fo
     <h2>الفيديوهات</h2>
     <p class="lede">مقاطع قصيرة من حصصي، ثم أحدث ما أرفعه على يوتيوب.</p>
     <h3 class="clips-h">من داخل الحصة</h3>
-    <figure class="clip-feat"><video controls preload="none" playsinline poster="clips/harf.jpg" src="clips/harf.mp4" aria-label="علامةُ الحرف: لا علامة!"></video><figcaption>علامةُ الحرف: لا علامة!<small>٤٠ ثانية</small></figcaption></figure><p class="clip-more"><button class="btn btn-line" type="button" id="clipbtn" aria-expanded="false" aria-controls="clips" data-less="إخفاء المقاطع" hidden>شاهد كل المقاطع (٣٩)</button></p>
+    <figure class="clip-feat"><div class="feat-box"><video controls preload="none" playsinline poster="clips/harf.jpg" src="clips/harf.mp4" aria-label="علامةُ الحرف: لا علامة!"></video><button class="feat-snd" type="button" id="featsnd" hidden>🔊 شغّل الصوت</button></div><figcaption>علامةُ الحرف: لا علامة!<small>٤٠ ثانية</small></figcaption></figure><p class="clip-more"><button class="btn btn-line" type="button" id="featnext" hidden>مقطع آخر</button><button class="btn btn-line" type="button" id="clipbtn" aria-expanded="false" aria-controls="clips" data-less="إخفاء المقاطع" hidden>شاهد كل المقاطع (٣٩)</button></p>
     <div class="clips" id="clips">
 <figure><video controls preload="none" playsinline poster="clips/iyyaka.jpg" src="clips/iyyaka.mp4" aria-label="لماذا لم يقل: «نعبدك»؟"></video><figcaption>لماذا لم يقل: «نعبدك»؟<small>لفتة بلاغية من سورة الفاتحة.</small></figcaption></figure>
 <figure><video controls preload="none" playsinline poster="clips/nasb.jpg" src="clips/nasb.mp4" aria-label="متى يُنصَب الفعل المضارع؟"></video><figcaption>متى يُنصَب الفعل المضارع؟<small>أنْ، لن، كي، حتى، لام التعليل، إذن.</small></figcaption></figure>
@@ -441,5 +441,26 @@ footer{background:var(--green);color:var(--on-green-muted);padding-block:22px;fo
 </script>
 <script data-goatcounter="https://ahmadaljendy.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>(function(){var c=document.getElementById("clips"),b=document.getElementById("clipbtn");if(!c||!b)return;var m=b.textContent;c.hidden=true;b.hidden=false;b.addEventListener("click",function(){var o=c.hidden;c.hidden=!o;b.setAttribute("aria-expanded",o);b.textContent=o?b.getAttribute("data-less"):m;if(!o)c.querySelectorAll("video").forEach(function(v){v.pause()})});var all=document.querySelectorAll(".clips video,.clip-feat video");all.forEach(function(v){v.addEventListener("play",function(){all.forEach(function(x){if(x!==v)x.pause()})})})})();</script>
+<script>(function(){
+var fig=document.querySelector(".clip-feat"),grid=document.getElementById("clips"),snd=document.getElementById("featsnd"),nxt=document.getElementById("featnext");
+if(!fig||!grid||!snd||!nxt)return;
+var v=fig.querySelector("video"),cap=fig.querySelector("figcaption");
+var list=[fig].concat([].slice.call(grid.querySelectorAll("figure"))).map(function(f){var x=f.querySelector("video");return{s:x.getAttribute("src"),p:x.getAttribute("poster"),t:x.getAttribute("aria-label"),c:f.querySelector("figcaption").innerHTML}});
+for(var k=list.length-1;k>0;k--){var r=Math.floor(Math.random()*(k+1)),q=list[k];list[k]=list[r];list[r]=q}
+try{var last=localStorage.getItem("featClip");if(last&&list[0].s.indexOf(last)>-1)list.push(list.shift())}catch(e){}
+var i=0,seen=false,own=false,runs=0,net=navigator.connection||{};
+var calm=(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)||net.saveData;
+function show(n){i=(n+list.length)%list.length;var c=list[i];v.pause();v.poster=c.p;v.src=c.s;v.setAttribute("aria-label",c.t);cap.innerHTML=c.c;try{localStorage.setItem("featClip",c.s.split("/").pop())}catch(e){}}
+function quiet(){if(own||calm||!seen||document.hidden||runs>=5)return;v.muted=true;var p=v.play();if(p)p.then(function(){snd.hidden=own||!v.muted}).catch(function(){})}
+function loud(){own=true;snd.hidden=true;v.muted=false;var p=v.play();if(p)p.catch(function(){})}
+show(0);nxt.hidden=false;
+snd.addEventListener("click",function(){v.currentTime=0;loud()});
+nxt.addEventListener("click",function(){show(i+1);loud()});
+v.addEventListener("volumechange",function(){if(!v.muted){own=true;snd.hidden=true}});
+v.addEventListener("ended",function(){runs++;show(i+1);if(own){if(seen)loud()}else{snd.hidden=true;quiet()}});
+if("IntersectionObserver" in window)new IntersectionObserver(function(e){seen=e[e.length-1].intersectionRatio>=.6;if(own)return;if(seen)quiet();else v.pause()},{threshold:[0,.6]}).observe(v);
+document.addEventListener("visibilitychange",function(){if(!own){if(document.hidden)v.pause();else quiet()}});
+document.addEventListener("play",function(e){if(e.target!==v&&e.target.tagName==="VIDEO"){own=true;snd.hidden=true;v.pause()}},true);
+})();</script>
 </body>
 </html>
