@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>المنصة | أحمد الجندي</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0D4636">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="platform.css">
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="../">أحمد الجندي</a>
+  <span class="bar-title">المنصة</span>
+  <div class="bar-actions">
+    <span id="who" class="who" hidden></span>
+    <button id="logout" class="chip" type="button" hidden>تسجيل الخروج</button>
+    <a class="chip" href="../">الموقع</a>
+  </div>
+</div></header>
+
+<main class="wrap main" id="app" aria-live="polite">
+  <p class="loading">جارٍ التحميل…</p>
+</main>
+
+<footer>منصة الأستاذ أحمد الجندي لتعليم العربية</footer>
+
+<!-- القوالب: كل شاشة قالب مستقل يملؤه app.js -->
+<template id="t-login">
+  <section class="card narrow">
+    <h1>الدخول إلى المنصة</h1>
+    <p class="lead">منصة للطلاب والمعلّمين: يتابع الطالب دروسه مع معلّمه، ويتابع المعلّم طلابه.</p>
+    <form id="f-login" class="form" novalidate>
+      <label>البريد الإلكتروني<input name="email" type="email" autocomplete="email" required dir="ltr"></label>
+      <label>كلمة المرور<input name="password" type="password" autocomplete="current-password" required dir="ltr"></label>
+      <p class="err" role="alert"></p>
+      <button class="btn btn-green" type="submit">الدخول</button>
+    </form>
+    <div class="or"><span>ليس لديك حساب؟</span></div>
+    <div class="choices">
+      <a class="choice" href="#student">
+        <b>سجِّل طالبًا</b>
+        <span>أنشئ حسابك بنفسك الآن، ثم يحدّد لك المشرف معلّمك.</span>
+      </a>
+      <a class="choice" href="#teacher">
+        <b>قدِّم طلبًا بصفتك معلّمًا</b>
+        <span>أرفق سيرتك الذاتية وشهاداتك ودرسًا تجريبيًّا، ويراجع المشرف طلبك.</span>
+      </a>
+    </div>
+  </section>
+</template>
+
+<template id="t-student">
+  <section class="card narrow">
+    <a class="back" href="#login">رجوع إلى الدخول</a>
+    <h1>التسجيل طالبًا</h1>
+    <p class="lead">بعد التسجيل يحدّد لك المشرف معلّمك، وتراه في صفحتك.</p>
+    <form id="f-student" class="form" novalidate>
+      <label>الاسم الكامل<input name="name" autocomplete="name" required maxlength="100"></label>
+      <label>البريد الإلكتروني<input name="email" type="email" autocomplete="email" required dir="ltr"></label>
+      <label>كلمة المرور <small>(ثمانية أحرف على الأقل)</small><input name="password" type="password" autocomplete="new-password" required minlength="8" dir="ltr"></label>
+      <label>البلد<input name="country" autocomplete="country-name" required maxlength="80"></label>
+      <fieldset class="fset">
+        <legend>ماذا تريد أن تدرس؟</legend>
+        <label class="inline"><input type="radio" name="goal" value="arabic" checked> اللغة العربية</label>
+        <label class="inline"><input type="radio" name="goal" value="grammar"> النحو</label>
+        <label class="inline"><input type="radio" name="goal" value="quran"> القرآن الكريم</label>
+        <label class="inline"><input type="radio" name="goal" value="other"> غير ذلك</label>
+      </fieldset>
+      <label>ملاحظات <small>(اختياري: مستواك، والأوقات المناسبة لك)</small><textarea name="notes" rows="3" maxlength="1000"></textarea></label>
+      <p class="err" role="alert"></p>
+      <button class="btn btn-green" type="submit">إنشاء الحساب</button>
+    </form>
+  </section>
+</template>
+
+<template id="t-teacher">
+  <section class="card narrow">
+    <a class="back" href="#login">رجوع إلى الدخول</a>
+    <h1>التقديم بصفتك معلّمًا</h1>
+    <p class="lead">املأ بياناتك، ثم أرفق الملفات في الخطوة التالية. يراجع المشرف الطلب ويوافق عليه أو يرفضه.</p>
+    <form id="f-teacher" class="form" novalidate>
+      <label>الاسم الكامل<input name="name" autocomplete="name" required maxlength="100"></label>
+      <label>البريد الإلكتروني<input name="email" type="email" autocomplete="email" required dir="ltr"></label>
+      <label>كلمة المرور <small>(ثمانية أحرف على الأقل)</small><input name="password" type="password" autocomplete="new-password" required minlength="8" dir="ltr"></label>
+      <label>البلد<input name="country" autocomplete="country-name" required maxlength="80"></label>
+      <label>ما تدرّسه<input name="subjects" required maxlength="300" placeholder="مثل: العربية لغير الناطقين بها، النحو، التجويد"></label>
+      <label>سنوات الخبرة<input name="experience" required maxlength="80" inputmode="numeric"></label>
+      <label>نبذة عنك<textarea name="about" rows="4" required maxlength="2000"></textarea></label>
+      <p class="err" role="alert"></p>
+      <button class="btn btn-green" type="submit">متابعة إلى رفع الملفات</button>
+    </form>
+  </section>
+</template>
+
+<template id="t-setup">
+  <section class="card narrow">
+    <h1>إعداد حساب المشرف</h1>
+    <p class="lead">لا يوجد مشرف بعد. أنشئ حساب المشرف الآن، ولا يمكن إنشاء غيره من هذه الصفحة بعد ذلك.</p>
+    <form id="f-setup" class="form" novalidate>
+      <label>الاسم<input name="name" autocomplete="name" required maxlength="100"></label>
+      <label>البريد الإلكتروني<input name="email" type="email" autocomplete="email" required dir="ltr"></label>
+      <label>كلمة المرور <small>(ثمانية أحرف على الأقل)</small><input name="password" type="password" autocomplete="new-password" required minlength="8" dir="ltr"></label>
+      <p class="err" role="alert"></p>
+      <button class="btn btn-green" type="submit">إنشاء حساب المشرف</button>
+    </form>
+  </section>
+</template>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "ahmadaljendy-platform",
+  "private": true,
+  "type": "module",
+  "description": "منصة الأستاذ أحمد الجندي: الخادم (Netlify Functions) وأداة تجهيز المعاينة",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^10.0.0"
+  }
+}

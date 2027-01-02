@@ -1,0 +1,7 @@
+# إعدادات Netlify لمنصة الأستاذ أحمد (لا تؤثر في GitHub Pages).
+[build]
+  command = "node scripts/build.mjs"
+  publish = "dist"
+
+[functions]
+  directory = "netlify/functions"
